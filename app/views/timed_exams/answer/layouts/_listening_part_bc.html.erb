@@ -56,7 +56,7 @@
                     label: audio_label,
                     status_text: audio_status,
                     hide_ui: single_use_audio,
-                    delay_ms: (set_index == 0 ? nil : 15000) %>
+                    delay_ms: (set_index == 0 ? nil : 12000) %>
             <% end %>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
@@ -68,7 +68,7 @@
                           label: "QUESTION AUDIO",
                           status_text: "Click to play question",
                           hide_ui: single_use_audio,
-                          delay_ms: (question_index == 0 ? nil : 7000) %>
+                          delay_ms: (question_index == 0 ? 5000 : 7000) %>
                   <% end %>
                   <%= render "timed_exams/answer/question_item", question: question, index: q_offset + question_index %>
                 </div>
